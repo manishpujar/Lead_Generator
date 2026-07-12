@@ -1,3 +1,7 @@
+# Lead Generator
+
+Automated web scraper for outbound telecom sales lead generation — built to eliminate manual prospect research for Cogeco, Bell Canada, and Ebox sales campaigns. Delivers 15,000+ validated leads/month at 95% serviceability accuracy. Ideated and built independently as a part time Business Analyst at Connect6 Group, Canada.
+
 # Canada411 Lead Scraper - Multi Postal Code
 
 A Python-based web scraper that extracts lead information (name, phone, address) from Canada411 directory for multiple postal codes simultaneously.
@@ -201,4 +205,4 @@ The scraper now prevents data loss when scraping multiple postal codes together:
 
 ## Legal Notice
 
-This scraper is for educational purposes. Please respect the website's terms of service and robots.txt file. Use responsibly and consider the impact on the target website. 
+This scraper is for educational purposes. Please respect the website's terms of service and robots.txt file. Use responsibly and consider the impact on the target website.
